@@ -1,3 +1,8 @@
+# Dépôt DMA
+
+> Ce dépôt contient aussi **DMAM English**, le logiciel d'autoformation en anglais :
+> voir [`dmam-english/`](dmam-english/README.md) (ouvrir `dmam-english/index.html` dans Chrome ou Edge).
+
 # Gestion Finances
 
 Application Android de gestion des finances personnelles, **multi-projets** et
